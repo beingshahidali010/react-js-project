@@ -1,0 +1,50 @@
+.feedback-comments{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+    width: 300px;
+    padding-bottom: 40px;
+}
+.design span{
+    font-size: 42px;
+    color: #ff9800 ;
+}
+.design h3{
+    padding: 5px 0;
+    padding-bottom: 20px;
+    font-size: 22px;
+}
+.design p{
+    color: #607d8b;
+    font-size: 16px;
+    width: 90%;
+}
+.feedback span{
+    font-size: 42px;
+    color: #00bcd4 ;
+}
+.feedback h3{
+    padding: 5px 0;
+    padding-bottom: 20px;
+    font-size: 22px;
+}
+.feedback p{
+    color: #607d8b;
+    font-size: 16px;
+    width: 90%;
+}
+.execution span{
+    font-size: 42px;
+    color: #ff9800 ;
+}
+.execution h3{
+    padding: 5px 0;
+    padding-bottom: 20px;
+    font-size: 22px;
+}
+.execution p{
+    color: #607d8b;
+    font-size: 16px;
+    width: 90%;
+}

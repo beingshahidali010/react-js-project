@@ -1,0 +1,128 @@
+.contact-bg{
+    background: linear-gradient(rgba(0,0,0,0.7)),
+    url(bg-land.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.contact-width{
+    padding-bottom: 60px;
+}
+.contact-detail{
+    text-align: center;
+    color: #fff;
+    padding: 30px 0;
+    padding-top: 45px;
+}
+.contact-detail h1{
+    padding: 10px 0;
+    font-size: 35px;
+}
+.contact-detail p{
+    padding: 15px 0;
+    font-size: 18px;
+}
+.contact-login{
+    display: flex;
+    justify-content: space-between;
+    background-color: #fff;
+    border-radius: 10px;
+}
+.user-data{
+    width: 500px;
+    padding: 40px 0;
+}
+.name{
+    display: flex;
+    gap: 20px;
+    padding: 30px 15px;
+    width: 150%;
+}
+.name input{
+    outline: none;
+    border: none;
+    background: transparent;
+    border-bottom: 1px solid #ced4da;
+    color: #ced4da;
+    padding: 7px 5px;
+    width: 100%;
+}
+.sub{
+    display: flex;
+    gap: 20px;
+    padding: 30px 15px;
+    width: 150%;
+}
+.sub input{
+    outline: none;
+    border: none;
+    background: transparent;
+    border-bottom: 1px solid #ced4da;
+    color: #ced4da;
+    padding: 7px 5px;
+    width: 100%;
+}
+.message{
+    display: flex;
+    gap: 20px;
+    padding: 30px 15px;
+    width: 150%;
+}
+.message input{
+        outline: none;
+    border: none;
+    background: transparent;
+    border-bottom: 1px solid #ced4da;
+    color: #ced4da;
+    padding: 7px 5px;
+    width: 100%;
+}
+.user-data button{
+    margin-left: 15px;
+    padding: 15px 25px;
+    border: none;
+    background-color: #3f51b5;
+    color: #fff;
+    border-radius: 5px;
+    font-size: 16px;
+    word-spacing: 2px;
+    margin: 30px 15px;
+}
+.company-loca{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+.location{
+    padding: 30px 15px;
+}
+.location span{
+    padding: 10px 0;
+    color: #3f51b5;
+    font-size: 30px;
+}
+.location h3{
+    font-size: 20px;
+}
+.caller{
+    padding: 30px 15px;
+}
+.caller span{
+    padding: 10px 0;
+    color: #3f51b5;
+    font-size: 30px;
+}
+.mail h3{
+    font-size: 20px;
+}
+.mail{
+    padding: 30px 15px ;
+}
+.mail span{
+    padding: 10px 0;
+    color: #3f51b5;
+    font-size: 30px;
+}
+.mail h3{
+    font-size: 20px;
+}

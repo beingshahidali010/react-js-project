@@ -1,0 +1,14 @@
+.f-parent{
+    background-color: #303f9f;
+}
+.footer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 15px 0;
+    gap: 20px;
+}
+.footer h4{
+    font-size: 27px;
+    color: #fff;
+}

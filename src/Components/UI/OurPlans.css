@@ -1,0 +1,76 @@
+.our-plan{
+    background-color: #3949ab;
+    padding: 60px 0;
+}
+.content{
+    text-align: center;
+    padding: 15px 0;
+    color: #fff;
+}
+.content h1{
+    font-size: 35px;
+}
+.content p{
+    padding: 10px 0;
+    font-size: 17px;
+}
+.price-plan{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+    color: #fff;
+}
+.our-plan h3{
+    font-size: 25px;
+    padding: 10px 0;
+}
+.price-plan h4{
+    font-size: 18px;
+    padding: 8px 0;
+}
+.price{
+    display: flex;
+    justify-content: center;
+    font-size: 35px;
+    padding: 30px 0;
+}
+.individual{
+    background: linear-gradient(45deg, rgba(62,69,81,0.7)),
+    url(bg-land.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    padding: 30px;
+    width: 30%;
+    border-radius: 10px;
+}
+.startup{
+    background: linear-gradient(45deg, rgba(0,150,136,0.7)),
+    url(bg-land.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    padding: 30px;
+    width: 30%;
+    border-radius: 10px;
+}
+.enterprise{
+    background: linear-gradient(45deg, rgba(244,67,54,0.7)),
+    url(bg-land.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    padding: 30px;
+    width: 30%;
+    border-radius: 10px;
+}
+.price-plan button{
+    margin: 15px 0;
+    margin-top: 23px;
+    padding: 13px 35px;
+    background: transparent;
+    border: none;
+    border: 2px solid #fff;
+    color: #fff;
+}

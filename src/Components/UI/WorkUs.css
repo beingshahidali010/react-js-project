@@ -1,0 +1,20 @@
+.work-us{
+    text-align: center;
+    margin-top: 80px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    justify-content: center;
+    width: 300px;
+}
+.work-us h1{
+    padding: 20px 0;
+    font-size: 43px;
+    width: 100%;
+}
+.work-us p{
+    width: 100%;
+    background-color: white;
+    font-size: 20px;
+    margin-bottom: 40px;
+}

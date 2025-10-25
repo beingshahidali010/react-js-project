@@ -1,0 +1,68 @@
+.our-members{
+    padding-bottom: 50px;
+}
+.members-content{
+    text-align: center;
+    padding: 30px 0;
+    padding-top: 45px;
+}
+.members-content h1 {
+    padding: 15px 0;
+    padding-bottom: 30px;
+    font-size: 35px;
+}
+.members-content p{
+    padding-bottom: 15px;
+    font-size: 18px;
+    color: #9e9e9e;
+}
+.members-detail{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.member-card{
+    display: flex;
+    gap: 30px;
+    justify-content: space-between;
+}
+.mem-data h3{
+    padding-bottom: 15px;
+}
+.mem-data h5{
+    padding-bottom: 15px;
+    font-size: 20px;
+    color: #607d8b;
+}
+.mem-data p{
+    color: #9e9e9e;
+    padding-bottom: 40px;
+    width: 280px;
+}
+.mem-data h4{
+    font-size: 18px;
+    color: #007bff;
+}
+
+.member-card-2{
+    display: flex;
+    gap: 30px;
+    justify-content: space-between;
+}
+.wo-data h3{
+    padding-bottom: 15px;
+}
+.wo-data h5{
+    padding-bottom: 15px;
+    font-size: 20px;
+    color: #607d8b;
+}
+.wo-data p{
+    color: #9e9e9e;
+    padding-bottom: 40px;
+    width: 280px;
+}
+.wo-data h4{
+    font-size: 18px;
+    color: #007bff;
+}

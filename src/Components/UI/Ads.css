@@ -1,0 +1,63 @@
+.Ads{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 60px;
+    padding-bottom: 70px;
+}
+.Ads img{
+    width: 40%;
+    height: auto;
+    border-radius: 10px;
+}
+.marketing{
+    display: flex;
+    gap: 15px;
+}
+.marketing span{
+    font-size: 32px;
+    color: #00bcd4;
+}
+.marketing h3{
+    font-size: 22px;
+    padding-bottom: 10px;
+}
+.marketing p{
+    width: 80%;
+    color: #9e9e9e;
+    padding-bottom: 10px;
+}
+.entertainment{
+    display: flex;
+    gap: 15px;
+}
+.entertainment span{
+    font-size: 32px;
+    color: #e91e63;
+}
+.entertainment h3{
+    font-size: 22px;
+    padding-bottom: 10px;
+}
+.entertainment p{
+    width: 80%;
+    color: #9e9e9e;
+    padding-bottom: 10px;
+}
+.communication{
+    display: flex;
+    gap: 15px;
+}
+.communication span{
+    font-size: 32px;
+    color: #00bcd4;
+}
+.communication h3{
+    font-size: 22px;
+    padding-bottom: 10px;
+}
+.communication p{
+    width: 80%;
+    color: #9e9e9e;
+    padding-bottom: 10px;
+}

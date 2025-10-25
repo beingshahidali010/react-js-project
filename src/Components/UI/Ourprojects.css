@@ -1,0 +1,17 @@
+.our-projects{
+    text-align: center;
+    width: 300px;
+    padding: 30px 0;
+}
+.project-d{
+    width: 100%;
+}
+.project-d h1{
+    padding: 8px 0;
+    font-size: 35px;
+}
+.project-d p{
+    font-size: 16px;
+    color: #607d8b;
+    padding: 15px 0;
+}
